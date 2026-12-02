@@ -1,0 +1,31 @@
+{
+	"name": "agent-run-dashboard",
+	"version": "0.1.0",
+	"private": true,
+	"license": "MIT",
+	"type": "module",
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"dev": "next dev --hostname 127.0.0.1",
+		"build": "next build",
+		"start": "next start --hostname 127.0.0.1",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run"
+	},
+	"dependencies": {
+		"next": "^16.5.0",
+		"pg": "^8.23.1",
+		"react": "^19.3.1",
+		"react-dom": "^19.3.1"
+	},
+	"devDependencies": {
+		"@types/node": "^24.19.4",
+		"@types/pg": "^8.23.1",
+		"@types/react": "^19.3.3",
+		"@types/react-dom": "^19.3.0",
+		"typescript": "^5.9.3",
+		"vitest": "^5.1.2"
+	}
+}
